@@ -31,4 +31,4 @@ b. Isi database (Pilih salah satu):
 
 Lalu buka browser dan akses: http://localhost:8000
 
-Copyright © 2024 Ballebalebambu
+Copyright © 2025 kelompok D
