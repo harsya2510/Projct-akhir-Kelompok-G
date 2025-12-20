@@ -1,14 +1,5 @@
 PROJECT YAYASAN MANAGEMENT SYSTEM
 AUTHOR & OWNER
-Developed by: Ballebalebambu
-
-⚠️ DISCLAIMER: EDUCATIONAL PURPOSE
-Project ini dibuat semata-mata untuk tujuan pembelajaran, eksperimen, dan pengembangan diri (Learning & Research).
-
-Segala fitur dan kode di dalamnya disusun sebagai bahan praktik untuk mempelajari Framework Laravel. Project ini tidak ditujukan untuk penggunaan komersial/produksi secara langsung tanpa pengembangan lebih lanjut.
-
-Project ini adalah properti pribadi milik Ballebalebambu. Dilarang menyalin atau mengklaim tanpa izin pemilik.
-
 PANDUAN INSTALASI (HOW TO RUN)
 Ikuti langkah-langkah berikut untuk menjalankan project ini di Localhost (XAMPP):
 
